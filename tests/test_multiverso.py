@@ -61,11 +61,13 @@ class TestMultiverso(unittest.TestCase):
     def test_tierra_mistica(self):
         self.assertEqual(
             contar_heroes("Tierra-Mística"), 3
+        )
 
     def test_tierra_aracnida(self):
         self.assertEqual(
-            contar_heroes("Tierra-Arácnida"), 2 
+            contar_heroes("Tierra-Arácnida"), 2
         )
+
     def test_tierra_asgard(self):
         self.assertEqual(
             contar_heroes("Tierra-Asgard"), 3
