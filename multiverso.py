@@ -26,8 +26,7 @@ def agregar_heroe(universo, heroe):
     """Incorpora un héroe a un universo."""
     if universo not in universos:
         universos[universo] = []
-    if heroe not in universos[universo]:
-        universos[universo].append(heroe)
+    universos[universo].append(heroe)
     return universos[universo]
 
 
